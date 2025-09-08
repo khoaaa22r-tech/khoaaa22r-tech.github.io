@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>จองโรงแรมในจังหวัดพัทลุง</title>
+    <style>
+        body {
+            font-family: Tahoma, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2e8b57;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .hotel-list, .booking-form {
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .hotel {
+            border-bottom: 1px solid #ddd;
+            padding: 15px 0;
+        }
+        .hotel:last-child {
+            border: none;
+        }
+        .hotel h3 {
+            margin: 0;
+        }
+        .booking-form input, .booking-form select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        .booking-form button {
+            background-color: #2e8b57;
+            color: white;
+            padding: 12px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+        }
+        .booking-form button:hover {
+            background-color: #246b45;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ระบบจองโรงแรมในจังหวัดพัทลุง</h1>
+    <p>ค้นหาและจองโรงแรมในพัทลุงได้ที่นี่!</p>
+</header>
+
+<section class="hotel-list">
+    <h2>โรงแรมแนะนำ</h2>
+    
+    <div class="hotel">
+        <h3>โรงแรมพัทลุงแกรนด์</h3>
+        <p>ตั้งอยู่ใจกลางเมืองพัทลุง ใกล้สถานีรถไฟ และตลาด</p>
+    </div>
+
+    <div class="hotel">
+        <h3>โรงแรมลำปำรีสอร์ท</h3>
+        <p>พักผ่อนใกล้ทะเลสาบสงขลา บรรยากาศธรรมชาติ</p>
+    </div>
+
+    <div class="hotel">
+        <h3>The Centris Hotel</h3>
+        <p>โรงแรมทันสมัย พร้อมสิ่งอำนวยความสะดวกครบครัน</p>
+    </div>
+</section>
+
+<section class="booking-form">
+    <h2>แบบฟอร์มจองห้องพัก</h2>
+    <form action="#" method="POST">
+        <label for="name">ชื่อ-นามสกุล:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="hotel">เลือกโรงแรม:</label>
+        <select id="hotel" name="hotel" required>
+            <option value="">-- กรุณาเลือกโรงแรม --</option>
+            <option value="พัทลุงแกรนด์">โรงแรมพัทลุงแกรนด์</option>
+            <option value="ลำปำรีสอร์ท">โรงแรมลำปำรีสอร์ท</option>
+            <option value="Centris">The Centris Hotel</option>
+        </select>
+
+        <label for="checkin">วันที่เช็คอิน:</label>
+        <input type="date" id="checkin" name="checkin" required>
+
+        <label for="checkout">วันที่เช็คเอาท์:</label>
+        <input type="date" id="checkout" name="checkout" required>
+
+        <label for="guests">จำนวนผู้เข้าพัก:</label>
+        <input type="number" id="guests" name="guests" min="1" required>
+
+        <button type="submit">จองห้องพัก</button>
+    </form>
+</section>
+
+</body>
+</html>
